@@ -29,3 +29,26 @@ main {
 h1 {
     font-size: 48px;
 }
+
+#intro {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background-color:#000000;
+    color: #04e24a;
+    font-family: 'Courier New', monospace;
+    padding: 64px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: opacity 0.8s ease;
+}
+
+#intro.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#welcome-line {
+    margin-bottom: 76px;
+}
