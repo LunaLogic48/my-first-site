@@ -52,3 +52,22 @@ h1 {
 #welcome-line {
     margin-bottom: 76px;
 }
+
+#skip-btn {
+  position: absolute;
+  bottom: 64px;
+  right: 64px;
+  background: transparent;
+  border: 0.5px solid #4ae67b;
+  font-family: 'Courier New', monospace;
+  color: #4ae67b;
+  font-size: 16px;
+  padding: 8px 16px;
+  cursor: pointer;
+
+}
+
+#skip-btn:hover {
+  color: #b3e8c1;
+  border: 0.5px solid #b3e8c1;
+}
