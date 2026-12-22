@@ -71,3 +71,10 @@ h1 {
   color: #b3e8c1;
   border: 0.5px solid #b3e8c1;
 }
+
+.tab-session {
+  display: none;
+}
+.tab-session.active {
+  display: block;
+}

@@ -17,6 +17,9 @@ const outputLines = [
 
 const welcomeMessage = "Welcome";
 
+const navLinks = document.querySelectorAll("nav a");
+const tabSessions = document.querySelectorAll(".tab-session");
+
 function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
@@ -59,3 +62,22 @@ async function skipIntro() {
 }
 skipBtn.addEventListener("click", skipIntro);
 runIntro()
+
+function switchTab(tabId) {
+    for (const session of tabSessions) {
+        session.classList.remove("active");
+    }
+    document.getElementById(tabId).classList.add("active");
+    for (const link of navLinks) {
+        link.classList.remove("active");
+        if (link.dataset.tab === tabId) {
+            link.classList.add("active");
+        }
+    }
+}
+for (const link of navLinks) { 
+    link.addEventListener("click", (event) => {
+        event.preventDefault();
+        switchTab(link.dataset.tab);
+    });
+}
