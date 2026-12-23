@@ -1,21 +1,48 @@
+
+:root {
+  --bg: #0c0225;
+  --text: #acdae3;
+  --panel: #210c3f;
+  --green: #2eca60;
+  --pink: #da74ad;
+  --cyan: #00e5ff;
+  --fontDisplay: "Cascadia Mono", Consolas, ui-monospace, monospace;
+}
+
+
 body {
-  background-color: #120329;
-  color: #839fb7;
-  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--fontDisplay);
+  background-attachment: fixed;
   margin: 0px;
+  background-image:
+    linear-gradient(rgba(0, 229, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+
+  min-height: 200vh;
+
 }
 
 nav {
   display: flex;
   gap: 24px;
   padding: 20px 32px;
-  border-bottom: 1px solid #1f2937;
+  border-bottom: 1px solid var(--panel);
 }
 
 nav a {
   color: #9099a0;
   text-decoration: none;
   font-weight: bold;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 6px;
+}
+
+nav a.active {
+  color: var(--text);
+  border-bottom-color: var(--pink);
 }
 
 nav a:hover {
@@ -77,4 +104,37 @@ h1 {
 }
 .tab-session.active {
   display: block;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 5px;
+  margin: 32px 0;
+  padding: 0 10px;
+}
+
+.side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+@media (max-width: 800px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.panel {
+  background-color: var(--panel);
+  padding: 28px;
+  border-top: 2px solid var(--cyan);
+  border-bottom: 1px solid rgba(0, 229, 255, 0.25);
+  clip-path: polygon(
+    0 0,
+    calc(100% - 24px) 0,
+    100% 24px,
+    100% 100%,
+    24px 100%,
+    0 calc(100% - 24px)
+  );
 }

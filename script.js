@@ -61,6 +61,7 @@ async function skipIntro() {
     intro.style.display = "none";
 }
 skipBtn.addEventListener("click", skipIntro);
+
 runIntro()
 
 function switchTab(tabId) {
