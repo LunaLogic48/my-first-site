@@ -3,9 +3,10 @@
   --bg: #0c0225;
   --text: #acdae3;
   --panel: #210c3f;
-  --green: #2eca60;
+  --green: #17ab46;
   --pink: #da74ad;
   --cyan: #00e5ff;
+  --muted: #9e9e9e;
   --fontDisplay: "Cascadia Mono", Consolas, ui-monospace, monospace;
 }
 
@@ -25,19 +26,77 @@ body {
 
 }
 
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--panel);
+  padding: 14px 24px;
+  margin: 16px 24px 0;
+  border: 1px solid var(--cyan);
+  border-left: 3px solid var(--cyan);
+  border-right: 3px solid var(--cyan);
+  position: sticky;
+  top: 16px;
+  z-index: 10;
+
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.brand-alias {
+  font-family: var(--fontDisplay);
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.brand-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+} 
+
+.status-online { color: var(--green); }
+
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.nav-divider {
+ color: var(--muted);
+ opacity: 0.5;
+}
+.sys-status {
+  color: var(--cyan);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+}
+.sys-active { color: var(--pink); }
+.node-ID { color: var(--muted); }
+
 nav {
   display: flex;
-  gap: 24px;
-  padding: 20px 32px;
-  border-bottom: 1px solid var(--panel);
+  align-items: center;
+  gap: 16px;
 }
 
 nav a {
-  color: #9099a0;
+  color: var(--muted);
   text-decoration: none;
   font-weight: bold;
   border-bottom: 2px solid transparent;
-  padding-bottom: 6px;
+  padding-bottom: 6px 0;
 }
 
 nav a.active {
@@ -48,6 +107,8 @@ nav a.active {
 nav a:hover {
   color: #ffffff;
 }
+
+
 
 main {
   padding: 32px;
