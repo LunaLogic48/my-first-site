@@ -21,9 +21,7 @@ body {
     linear-gradient(rgba(0, 229, 255, 0.05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(0, 229, 255, 0.05) 1px, transparent 1px);
   background-size: 50px 50px;
-
   min-height: 200vh;
-
 }
 
 header {
@@ -36,7 +34,6 @@ header {
   border: 1px solid var(--cyan);
   border-left: 3px solid var(--cyan);
   border-right: 3px solid var(--cyan);
-  position: sticky;
   top: 16px;
   z-index: 10;
 
@@ -170,9 +167,10 @@ h1 {
 .dashboard-grid {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
-  gap: 5px;
-  margin: 32px 0;
+  gap: 20px;
+  margin: 32px 18px;
   padding: 0 10px;
+  align-items: start;
 }
 
 .side-column {
@@ -189,6 +187,7 @@ h1 {
   background-color: var(--panel);
   padding: 28px;
   border-top: 2px solid var(--cyan);
+  box-shadow: inset 0 8px 16px -8px rgba(46, 185, 203, 0.55);
   border-bottom: 1px solid rgba(0, 229, 255, 0.25);
   clip-path: polygon(
     0 0,
@@ -198,4 +197,70 @@ h1 {
     24px 100%,
     0 calc(100% - 24px)
   );
+}
+.panel.accent-pink {
+  border-top-color: var(--pink);
+  box-shadow: inset 0 8px 16px -8px rgba(255, 42, 133, 0.55);
+  border-bottom-color: rgba(255, 42, 133, 0.25);
+}
+
+.event-tag {
+  display: inline-block;
+  color: var(--pink);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  padding: 3px 8px;
+  margin-bottom: 16px;
+  box-shadow: 0 0 12px rgba(255, 42, 133, 0.45);
+}
+.event-body {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+#event-avatar {
+  width: 120px; 
+  height: 120px; 
+  border: 2px solid var(--cyan);
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.25);
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.event-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+}
+.event-status {
+  margin: 0;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.status-dot {
+  color: var(--green);
+}
+#event-name {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: 0.06em;
+  color: var(--text);
+}
+.event-link-button {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid var(--cyan);
+  color: var(--cyan);
+  text-decoration: none;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+.event-link-button:hover {
+  background-color: var(--cyan);
+  color: var(--bg);
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.4);
 }

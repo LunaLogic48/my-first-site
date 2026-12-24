@@ -82,3 +82,24 @@ for (const link of navLinks) {
         switchTab(link.dataset.tab);
     });
 }
+
+// all information about the active event
+
+const activeEvent = {
+    name: "Hack Club Voyage",
+    status: "linked",
+    avatar: "images/voyage-pfp.jpg",
+    profileURL: "https://voyage.hackclub.com/?ref=lunalogic",
+    buttonLabel: "View my Profile"
+};
+
+const eventName = document.getElementById("event-name");
+const eventStatusText = document.getElementById("event-status-text");
+const eventAvatar = document.getElementById("event-avatar");
+const eventLink = document.getElementById("event-link");
+
+eventName.textContent = activeEvent.name;
+eventStatusText.textContent = activeEvent.status;
+eventAvatar.src = activeEvent.avatar;
+eventLink.href = activeEvent.profileURL;
+eventLink.textContent = activeEvent.buttonLabel;
