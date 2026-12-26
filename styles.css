@@ -36,6 +36,7 @@ header {
   border-right: 3px solid var(--cyan);
   top: 16px;
   z-index: 10;
+  position: sticky
 
 }
 
@@ -113,6 +114,8 @@ main {
 
 h1 {
     font-size: 48px;
+    margin-bottom: 0;
+    line-height: 1;
 }
 
 #intro {
@@ -136,6 +139,12 @@ h1 {
 
 #welcome-line {
     margin-bottom: 76px;
+}
+
+.hacker-line {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 3px;
 }
 
 #skip-btn {
