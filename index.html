@@ -41,13 +41,80 @@
         <section id="home" class="tab-session active">
             <div class="dashboard-grid">
                 <div class="panel hero-card">
-                    <h1>
-                        Welcome
-                    </h1>
-                    <p class= "hacker-line">[GUEST_SESSION // ACCESS_GRANTED // PROTOCOL_01]</p>
-                    <h2>
-                        I'm <span class="username">LunaLogic</span>. <br>
-                    </h2>
+                    
+                    <div class="hero-top">
+                        <div class="hero-text">
+                            <h1>
+                                Welcome
+                            </h1>
+                            <p class= "hacker-line">[GUEST_SESSION // ACCESS_GRANTED // PROTOCOL_01]</p>
+                                <h2>
+                                    I'm <span class="username">LunaLogic</span>. <br>
+                                </h2>
+                        </div>
+                        <div class="padlock-slot">
+                            <svg class="hud-padlock" viewBox="0 0 120 140" fill="none" stroke-width="2" aria-hidden="true">
+                                <polygon class="lock-line" points="30,62 90,62 100,72 100,112 90,122 30,122 20,112 20,72" />
+                                <polygon class="lock-line inner" points="33,69 87,69 93,75 93,109 87,115 33,115 27,109 27,75" />
+                                <path class="lock-line" d="M 36 62 L 36 40 A 24 24 0 0 1 84 40 L 84 62" />
+                                <path class="lock-line" d="M 44 62 L 44 40 A 16 16 0 0 1 76 40 L 76 62" />
+                                <path class="lock-keyhole" d="M 56 94 L 54 107 L 66 107 L 64 94 A 8 8 0 1 0 56 94 Z" />
+                                <line class="lock-line inner" x1="27" y1="92" x2="40" y2="92" />
+                                <line class="lock-line inner" x1="80" y1="92" x2="93" y2="92" />
+
+                                <!-- Dashed centerline right down the middle of the shackle (r = 20) -->
+                                <path class="lock-line fine" stroke-dasharray="4 3" d="M 40 62 L 40 40 A 20 20 0 0 1 80 40 L 80 62" />
+
+                                <!-- Locking collars sitting flush on the top edge (y = 62) -->
+                                <path class="lock-line" d="M 33 62 L 33 56 L 47 56 L 47 62" />
+                                <path class="lock-line" d="M 73 62 L 73 56 L 87 56 L 87 62" />
+
+                                <!-- Horizontal grip ribs across the shackle legs -->
+                                <line class="lock-line fine" x1="36" y1="45" x2="44" y2="45" />
+                                <line class="lock-line fine" x1="36" y1="50" x2="44" y2="50" />
+                                <line class="lock-line fine" x1="76" y1="45" x2="84" y2="45" />
+                                <line class="lock-line fine" x1="76" y1="50" x2="84" y2="50" />
+
+
+                                <path class="lock-line fine" d="M 10 22 L 10 10 L 22 10" />
+                                <path class="lock-line fine" d="M 98 10 L 110 10 L 110 22" />
+                                <path class="lock-line fine" d="M 110 118 L 110 130 L 98 130" />
+                                <path class="lock-line fine" d="M 22 130 L 10 130 L 10 118" />
+                                <line class="lock-line fine" x1="60" y1="5" x2="60" y2="12" />
+                                <line class="lock-line fine" x1="60" y1="126" x2="60" y2="134" />
+
+
+                                <!-- Left flank slats -->
+                                <line class="lock-line fine" x1="27" y1="80" x2="36" y2="80" />
+                                <line class="lock-line fine" x1="27" y1="86" x2="36" y2="86" />
+                                <line class="lock-line fine" x1="27" y1="98" x2="36" y2="98" />
+                                <line class="lock-line fine" x1="27" y1="104" x2="36" y2="104" />
+
+                                <!-- Right flank slats -->
+                                <line class="lock-line fine" x1="84" y1="80" x2="93" y2="80" />
+                                <line class="lock-line fine" x1="84" y1="86" x2="93" y2="86" />
+                                <line class="lock-line fine" x1="84" y1="98" x2="93" y2="98" />
+                                <line class="lock-line fine" x1="84" y1="104" x2="93" y2="104" />
+
+                                <!-- Bottom ruler ticks (center line is taller) -->
+                                <line class="lock-line fine" x1="45" y1="118" x2="45" y2="122" />
+                                <line class="lock-line fine" x1="50" y1="118" x2="50" y2="122" />
+                                <line class="lock-line fine" x1="55" y1="118" x2="55" y2="122" />
+                                <line class="lock-line inner" x1="60" y1="115" x2="60" y2="122" />
+                                <line class="lock-line fine" x1="65" y1="118" x2="65" y2="122" />
+                                <line class="lock-line fine" x1="70" y1="118" x2="70" y2="122" />
+                                <line class="lock-line fine" x1="75" y1="118" x2="75" y2="122" />
+
+            
+                                <!-- Top & bottom vertical targeting ticks -->
+                                <line class="lock-line inner" x1="60" y1="69" x2="60" y2="75" />
+                                <line class="lock-line inner" x1="60" y1="109" x2="60" y2="115" />
+                            </svg>
+                        </div>
+
+                    </div>
+
+                    
                     <h3>Who I am<br></h3>
                     <p>
                         I joined Hack Club in 2026 to learn by building things from scratch.<br>
@@ -55,15 +122,7 @@
                         Right now, I'm learning how to build a website as you are reading this, while also exploring other technologies.<br>
                         I also already have some experience with programming, especially Python, as I have been coding for a while now.<br>
                     </p>
-                     <svg class="hud-padlock" viewBox="0 0 120 140" fill="none" stroke-width="2" aria-hidden="true" stroke="cyan">
-                        <polygon class="lock-line" points="30,62 90,62 100,72 100,112 90,122 30,122 20,112 20,72" />
-                        <polygon class="lock-line inner" points="33,69 87,69 93,75 93,109 87,115 33,115 27,109 27,75" />
-                        <path class="lock-line" d="M 36 62 L 36 40 A 24 24 0 0 1 84 40 L 84 62" />
-                        <path class="lock-line" d="M 44 62 L 44 40 A 16 16 0 0 1 76 40 L 76 62" />
-                        <path class="lock-keyhole" d="M 56 94 L 54 107 L 66 107 L 64 94 A 8 8 0 1 0 56 94 Z" />
-                        <line class="lock-line inner" x1="27" y1="92" x2="40" y2="92" />
-                        <line class="lock-line inner" x1="80" y1="92" x2="93" y2="92" />
-                    </svg>
+                     
                 </div>
                 <div class="side-column">
                     <div class="panel accent-pink event-card">
