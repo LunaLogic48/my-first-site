@@ -103,3 +103,11 @@ eventStatusText.textContent = activeEvent.status;
 eventAvatar.src = activeEvent.avatar;
 eventLink.href = activeEvent.profileURL;
 eventLink.textContent = activeEvent.buttonLabel;
+
+// The current project
+
+const enterArchiveBtn = document.getElementById("enter-archive-btn");
+enterArchiveBtn.addEventListener("click", () => {
+    switchTab("archive")
+    window.scrollTo({ top: 0, behavior: "smooth" });
+});
